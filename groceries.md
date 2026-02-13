@@ -1,0 +1,1 @@
+leben teuer ya
